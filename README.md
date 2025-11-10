@@ -1,4 +1,4 @@
-# 🏠 Airbnb EDA Project
+# 🏠 NewYork Airbnb EDA Project
 
 > An exploratory data analysis on Airbnb listings to uncover insights about pricing, locations, and property trends.
 
@@ -87,3 +87,4 @@ cd New_York_Airbnb_EDA_Project
 
 # Open the notebook
 jupyter notebook new_york_airbnb_eda.ipynb
+
